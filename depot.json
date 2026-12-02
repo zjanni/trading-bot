@@ -10,7 +10,7 @@
     "kapital_vorher": 1000.0
   },
   "buyhold_coins": 0.01855876943654907,
-  "letzter_verarbeiteter_tag": "2026-11-29",
+  "letzter_verarbeiteter_tag": "2026-12-01",
   "signale": [
     {
       "datum": "2026-07-14",
@@ -788,6 +788,16 @@
       "datum": "2026-11-29",
       "depotwert": 955.72,
       "buy_hold": 1017.67
+    },
+    {
+      "datum": "2026-11-30",
+      "depotwert": 955.72,
+      "buy_hold": 1015.09
+    },
+    {
+      "datum": "2026-12-01",
+      "depotwert": 955.72,
+      "buy_hold": 1019.21
     }
   ]
 }
